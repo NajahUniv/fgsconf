@@ -13,29 +13,25 @@ The International Conference for Graduate Students aims to create a vibrant ecos
 
 ### Primary Goals
 
-#### 1. Foster Research Excellence
-Provide a platform for graduate students to present their innovative research findings and receive constructive feedback from peers and experts in their fields.
+#### 1. Encourage Graduate Student Research
+Encourage graduate students to present their research in various scientific and humanities disciplines.
 
-#### 2. Promote Interdisciplinary Collaboration
-Encourage dialogue and collaboration across different academic disciplines, fostering holistic approaches to complex global challenges.
+#### 2. Promote Innovation and Collaboration
+Promote a culture of innovation and interdisciplinary collaboration among researchers from diverse fields.
 
-#### 3. Build Professional Networks
-Create opportunities for graduate students to establish lasting professional connections with researchers, faculty, and industry partners worldwide.
+#### 3. Provide Networking Opportunities
+Provide opportunities for networking between students, researchers, and industry professionals worldwide.
 
-#### 4. Support Academic Development
-Offer workshops, mentoring sessions, and career development opportunities to help early-career researchers advance their academic and professional goals.
+#### 4. Enhance Research Quality
+Enhance the quality of postgraduate research through academic dialogue and constructive feedback from peers and experts.
 
-#### 5. Address Global Challenges
-Focus on research that contributes to solving pressing societal, environmental, and technological challenges facing our world today.
-
-#### 6. Enhance Research Visibility
-Provide a prestigious venue for graduate students to gain recognition for their work and contribute to the broader academic community.
+#### 5. Highlight Research Impact
+Highlight the role of graduate research in advancing national and global development and addressing critical challenges.
 
 ### Expected Outcomes
 
-- Publication opportunities in conference proceedings
-- Potential collaborations on international research projects
-- Enhanced research skills through peer exchange
-- Exposure to diverse methodologies and perspectives
-- Career advancement opportunities
-
+- High-quality research presentations across three academic tracks
+- Meaningful connections between students and professionals
+- Constructive feedback to improve research quality
+- Recognition through awards and publication opportunities
+- Enhanced visibility for graduate student research

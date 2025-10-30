@@ -9,78 +9,74 @@ nav_weight: 5
 
 ## Conference Awards
 
-The International Conference for Graduate Students recognizes excellence in research and presentation through several prestigious awards.
+The International Conference for Graduate Students recognizes excellence in research and presentation through awards in each academic track.
 
-### Best Paper Awards
+### Award Categories
 
-#### Overall Best Paper Award
-- **Prize**: $1,000 USD + Certificate + Publication opportunity
-- **Criteria**: Originality, methodology, impact, and presentation quality
-- **Categories**: One award across all tracks
+Each of the three scientific tracks will grant **two awards** to outstanding participants:
 
-#### Best Paper by Track
-- **Prize**: $500 USD + Certificate per track
-- **Tracks**:
-  - Science, Technology, and Engineering
-  - Health and Medical Sciences
-  - Social Sciences and Humanities
-  - Business, Economics, and Management
+#### Best Oral Presentation Award
+- **Prize**: $1,000 USD per track
+- **Total**: 3 awards (one per track)
+- **Criteria**: Research quality, presentation skills, Q&A handling, and overall impact
+- **Selection**: Evaluated by scientific committee members and session chairs
 
-### Best Presentation Awards
+#### Best Poster Presentation Award
+- **Prize**: $500 USD per track
+- **Total**: 3 awards (one per track)
+- **Criteria**: Visual design, content quality, research significance, and presenter engagement
+- **Selection**: Judged during dedicated poster sessions by committee members
 
-#### Best Oral Presentation
-- **Prize**: $300 USD + Certificate
-- **Criteria**: Clarity, engagement, Q&A handling, and communication skills
-- **Selection**: Evaluated by session chairs and audience feedback
+### Scientific Tracks
 
-#### Best Poster Presentation
-- **Prize**: $200 USD + Certificate
-- **Criteria**: Visual design, content quality, and presenter engagement
-- **Selection**: Judged during poster sessions
+Awards will be presented in each of the following tracks:
 
-### Special Recognition Awards
+1. **Medical and Health Sciences**
+   - Best Oral Presentation: $1,000
+   - Best Poster Presentation: $500
 
-#### Innovation Award
-- **Prize**: $500 USD + Certificate
-- **For**: Most innovative research approach or methodology
-- **Selection**: Scientific committee decision
+2. **Natural Sciences**
+   - Best Oral Presentation: $1,000
+   - Best Poster Presentation: $500
 
-#### Impact Award
-- **Prize**: $500 USD + Certificate
-- **For**: Research with the highest potential societal or practical impact
-- **Selection**: Advisory board decision
+3. **Humanities**
+   - Best Oral Presentation: $1,000
+   - Best Poster Presentation: $500
 
-#### Young Researcher Award
-- **Prize**: $400 USD + Certificate
-- **For**: Outstanding first-year graduate student presentation
-- **Eligibility**: Students in their first year of graduate studies
+### Total Awards
 
-### Publication Opportunities
-
-All accepted papers are eligible for publication in the conference proceedings. Selected best papers will be invited for:
-
-- Extended publication in partner journals (with fast-track review)
-- Inclusion in a special edited volume
-- Feature in the university research magazine
+- **Total Prize Money**: $4,500 USD
+- **Total Number of Awards**: 6 awards
+- **Winners per Track**: 2 awards
 
 ### Award Selection Process
 
-1. **Submission**: All accepted papers are automatically considered
-2. **First Review**: Scientific committee shortlists candidates
-3. **Presentation Evaluation**: Judges assess presentations during the conference
-4. **Final Selection**: Committees meet on Day 3 to finalize winners
-5. **Ceremony**: Awards presented at the closing ceremony
+1. **Submission**: All accepted papers are automatically considered for awards
+2. **Presentation Evaluation**: Scientific committee members and session chairs evaluate presentations during the conference
+3. **Poster Session**: Dedicated judging during poster presentation sessions
+4. **Final Selection**: Committees meet to finalize award winners
+5. **Awards Ceremony**: Winners announced and prizes presented during the closing ceremony
+
+### Evaluation Criteria
+
+#### For Oral Presentations
+- Research originality and significance
+- Methodology and scientific rigor
+- Clarity of presentation
+- Quality of visual materials
+- Ability to answer questions
+- Contribution to the field
+
+#### For Poster Presentations
+- Visual design and layout
+- Clarity of information
+- Research quality and innovation
+- Ability to communicate findings
+- Engagement with viewers
+- Overall impact
 
 ### Previous Winners
 
-Award winners from previous editions will be featured here to inspire and celebrate excellence in graduate research.
+Award recipients will be featured on this website to celebrate excellence in graduate research and inspire future participants.
 
-*Stay tuned for announcements of this year's recipients!*
-
-### Sponsors
-
-These awards are made possible through the generous support of:
-- An-Najah National University Research Fund
-- Graduate Studies Excellence Fund
-- Corporate and institutional sponsors (see Sponsors page)
-
+*Winners will be announced at the conference closing ceremony on April 13, 2026*

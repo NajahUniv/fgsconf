@@ -4,7 +4,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'International Conference for Graduate Students | FGS 2026',
-  description: 'Graduate Students\' Visions for the Future - Join us for three days of groundbreaking research, networking, and innovation at An-Najah National University.',
+  description: 'Graduate Students\' Visions for the Future - Join us April 12-13, 2026 at Prince Turki Theater, An-Najah National University.',
 };
 
 export default async function Home() {
@@ -21,30 +21,31 @@ export default async function Home() {
         <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { number: '300+', label: 'Graduate Students', icon: (
-                <svg className="w-8 h-8 mx-auto mb-3 text-primary-500 pulse-slow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+              { number: '2', label: 'Days', icon: (
+                <svg className="w-8 h-8 mx-auto mb-3 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
                 </svg>
               )},
-              { number: '50+', label: 'Research Papers', icon: (
-                <svg className="w-8 h-8 mx-auto mb-3 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              { number: '3', label: 'Scientific Tracks', icon: (
+                <svg className="w-8 h-8 mx-auto mb-3 text-primary-500 pulse-slow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
                 </svg>
               )},
-              { number: '15+', label: 'Countries', icon: (
+              { number: 'Apr 12-13', label: '2026', icon: (
                 <svg className="w-8 h-8 mx-auto mb-3 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
               )},
-              { number: '3', label: 'Days', icon: (
+              { number: 'Nablus', label: 'Palestine', icon: (
                 <svg className="w-8 h-8 mx-auto mb-3 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
               )}
             ].map((stat, i) => (
               <div key={i} className={`text-center fade-in-up delay-${(i + 1) * 100}`}>
                 {stat.icon}
-                <div className="text-5xl lg:text-6xl font-light text-gray-900 mb-2">{stat.number}</div>
+                <div className="text-4xl lg:text-5xl font-light text-gray-900 mb-2">{stat.number}</div>
                 <div className="text-sm text-gray-600 uppercase tracking-wider">{stat.label}</div>
               </div>
             ))}
@@ -64,11 +65,11 @@ export default async function Home() {
               </h2>
               
               <p className="text-lg text-gray-600 mb-5 leading-relaxed">
-                The International Conference for Graduate Students brings together emerging researchers from around the world to share groundbreaking work and foster meaningful collaborations across disciplines.
+                The International Conference for Graduate Students provides a global platform for graduate students to present their innovative research, exchange ideas, and build interdisciplinary collaborations.
               </p>
               
               <p className="text-base text-gray-500 mb-8 leading-relaxed">
-                This conference reflects An-Najah National University's vision to promote scientific excellence and research that addresses societal and global challenges.
+                The conference reflects An-Najah National University's vision in promoting scientific excellence and fostering research that addresses societal and global challenges.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -89,26 +90,11 @@ export default async function Home() {
               <div className="relative h-[400px] lg:h-[500px] overflow-hidden rounded-lg shadow-xl hover:shadow-2xl transition-shadow duration-500">
                 <img 
                   src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80" 
-                  alt="Conference attendees networking"
+                  alt="Conference attendees"
                   className="w-full h-full object-cover"
                 />
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Visual Divider with Pattern */}
-      <div className="bg-gray-50 py-12 border-y border-gray-200">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-3 gap-8 items-center opacity-40">
-            <div className="h-px bg-gradient-to-r from-transparent via-gray-300 to-gray-300"></div>
-            <div className="text-center">
-              <svg className="w-8 h-8 mx-auto text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-              </svg>
-            </div>
-            <div className="h-px bg-gradient-to-l from-transparent via-gray-300 to-gray-300"></div>
           </div>
         </div>
       </div>
@@ -124,38 +110,38 @@ export default async function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { 
-                title: "Research Excellence", 
-                desc: "Present innovative research findings and receive constructive feedback from peers and experts in your field.",
+                title: "Present Your Research", 
+                desc: "Encourage graduate students to present their research in various scientific and humanities disciplines.",
                 image: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&q=80",
                 delay: 100
               },
               { 
-                title: "Global Collaboration", 
-                desc: "Encourage dialogue across disciplines, fostering holistic approaches to complex challenges.",
+                title: "Innovation & Collaboration", 
+                desc: "Promote a culture of innovation and interdisciplinary collaboration among researchers.",
                 image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80",
                 delay: 200
               },
               { 
-                title: "Professional Networks", 
-                desc: "Establish lasting connections with researchers and partners worldwide.",
+                title: "Networking Opportunities", 
+                desc: "Provide opportunities for networking between students, researchers, and industry professionals.",
                 image: "https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=400&q=80",
                 delay: 300
               },
               { 
-                title: "Career Development", 
-                desc: "Workshops and mentoring sessions to help early-career researchers advance their goals.",
+                title: "Enhance Research Quality", 
+                desc: "Enhance the quality of postgraduate research through academic dialogue and constructive feedback.",
                 image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&q=80",
                 delay: 400
               },
               { 
-                title: "Global Challenges", 
-                desc: "Focus on research contributing to solving pressing societal and technological challenges.",
+                title: "National & Global Impact", 
+                desc: "Highlight the role of graduate research in advancing national and global development.",
                 image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&q=80",
                 delay: 500
               },
               { 
-                title: "Academic Visibility", 
-                desc: "Gain recognition and contribute to the broader academic community.",
+                title: "Scientific Excellence", 
+                desc: "Foster scientific excellence and research addressing societal and global challenges.",
                 image: "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=400&q=80",
                 delay: 600
               }
@@ -180,232 +166,207 @@ export default async function Home() {
         </div>
       </div>
 
-      {/* Schedule - Dark with card layout */}
-      <div className="relative bg-gray-900 py-20">
-        <div 
-          className="absolute inset-0 opacity-5"
-          style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=1920&q=80')",
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-          }}
-        ></div>
-
-        <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
+      {/* Important Dates - Enhanced Timeline */}
+      <div className="bg-white py-20 border-t border-gray-200">
+        <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="text-xs uppercase tracking-widest text-primary-400 mb-3">August 15-17, 2026</div>
-            <h2 className="text-4xl sm:text-5xl font-light text-white">Three Days of Innovation</h2>
+            <div className="text-xs uppercase tracking-widest text-primary-600 mb-3">Timeline</div>
+            <h2 className="text-4xl sm:text-5xl font-light text-gray-900">Important Dates</h2>
+            <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+              Stay on track with these key milestones for the conference
+            </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {[
-              {
-                day: '01',
-                dayLabel: 'Day One',
-                date: 'August 15',
-                highlight: 'Opening & Keynotes',
-                items: [
-                  { time: '09:00', title: 'Registration & Welcome Coffee' },
-                  { time: '10:00', title: 'Opening Ceremony' },
-                  { time: '11:00', title: 'Keynote: Future of Graduate Research' },
-                  { time: '14:00', title: 'Parallel Sessions (4 Tracks)' },
-                  { time: '16:30', title: 'Poster Session' },
-                  { time: '18:00', title: 'Welcome Reception' }
-                ]
-              },
-              {
-                day: '02',
-                dayLabel: 'Day Two',
-                date: 'August 16',
-                highlight: 'Research & Workshops',
-                items: [
-                  { time: '09:00', title: 'Keynote: Interdisciplinary Innovation' },
-                  { time: '11:00', title: 'Research Presentations' },
-                  { time: '14:00', title: 'Workshop Sessions' },
-                  { time: '16:30', title: 'Career Panel Discussion' },
-                  { time: '18:00', title: 'Cultural Evening' }
-                ]
-              },
-              {
-                day: '03',
-                dayLabel: 'Day Three',
-                date: 'August 17',
-                highlight: 'Awards & Closing',
-                items: [
-                  { time: '09:00', title: 'Keynote: Research Impact' },
-                  { time: '11:00', title: 'Final Parallel Sessions' },
-                  { time: '14:00', title: 'Best Paper Presentations' },
-                  { time: '15:00', title: 'Awards Ceremony' },
-                  { time: '16:00', title: 'Closing Remarks' }
-                ]
-              }
-            ].map((day, i) => (
-              <div key={i} className={`group bg-gray-800/50 border border-gray-700 hover:border-primary-500 transition-all duration-500 hover:scale-105 fade-in-up delay-${(i + 1) * 100}`}>
-                <div className="bg-primary-600 p-6 text-center">
-                  <div className="text-5xl font-light text-white mb-2">{day.day}</div>
-                  <div className="text-sm uppercase tracking-widest text-primary-100 mb-1">{day.dayLabel}</div>
-                  <div className="text-lg text-white font-light">{day.date}</div>
-                </div>
-                
-                <div className="p-6">
-                  <div className="text-lg font-medium text-white mb-6 pb-4 border-b border-gray-700">
-                    {day.highlight}
-                  </div>
-                  
-                  <div className="space-y-4">
-                    {day.items.map((item, j) => (
-                      <div key={j} className="flex items-start gap-4 text-sm">
-                        <div className="text-primary-400 font-medium min-w-[50px]">{item.time}</div>
-                        <div className="text-gray-400 group-hover:text-gray-300 transition-colors">{item.title}</div>
+          <div className="relative">
+            {/* Timeline Line */}
+            <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-gray-200 transform -translate-x-1/2"></div>
+
+            <div className="space-y-12">
+              {[
+                { 
+                  date: 'January 1, 2026',
+                  time: '23:59 GMT',
+                  event: 'Abstract Submission Deadline', 
+                  desc: 'Submit your research abstract through the online portal. All submissions undergo peer-review by our scientific committees.',
+                  action: 'Submit Your Abstract',
+                  icon: (
+                    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                    </svg>
+                  )
+                },
+                { 
+                  date: 'February 15, 2026',
+                  time: 'Via Email',
+                  event: 'Acceptance Notification', 
+                  desc: 'Authors will be notified of their paper acceptance status via email. Accepted papers will receive presentation guidelines and further instructions.',
+                  action: 'Check Your Email',
+                  icon: (
+                    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  )
+                },
+                { 
+                  date: 'April 12-13, 2026',
+                  time: 'Sunday-Monday',
+                  event: 'Conference Days', 
+                  desc: 'Two days of presentations, networking, and awards at Prince Turki Theater. Connect with researchers from around the world and showcase your work.',
+                  action: 'Join the Conference',
+                  icon: (
+                    <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                  ),
+                  highlight: true
+                }
+              ].map((item, i) => (
+                <div key={i} className={`relative grid md:grid-cols-2 gap-8 items-center ${i % 2 === 0 ? '' : 'md:flex-row-reverse'}`}>
+                  {/* Left Side (even) or Right Side (odd) */}
+                  <div className={`${i % 2 === 0 ? 'md:text-right md:pr-12' : 'md:order-2 md:pl-12'}`}>
+                    <div className={`inline-block ${i % 2 === 0 ? 'md:float-right' : ''}`}>
+                      <div className={`inline-flex items-center justify-center w-16 h-16 rounded-full mb-4 ${
+                        item.highlight 
+                          ? 'bg-primary-500 text-white' 
+                          : 'bg-gray-100 text-primary-600'
+                      }`}>
+                        {item.icon}
                       </div>
-                    ))}
+                      <div className={`${i % 2 === 0 ? 'md:text-right' : ''}`}>
+                        <div className="text-sm uppercase tracking-wider text-primary-600 mb-2">{item.time}</div>
+                        <div className="text-3xl font-light text-gray-900 mb-2">{item.event}</div>
+                        <div className="text-lg font-medium text-gray-700 mb-1">{item.date}</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Timeline Dot */}
+                  <div className="hidden md:block absolute left-1/2 top-8 transform -translate-x-1/2">
+                    <div className={`w-4 h-4 rounded-full border-4 ${
+                      item.highlight 
+                        ? 'bg-primary-500 border-primary-200' 
+                        : 'bg-white border-primary-400'
+                    }`}></div>
+                  </div>
+
+                  {/* Right Side (even) or Left Side (odd) */}
+                  <div className={`${i % 2 === 0 ? 'md:pl-12' : 'md:order-1 md:pr-12 md:text-right'}`}>
+                    <div className={`p-6 rounded-lg border ${
+                      item.highlight 
+                        ? 'bg-primary-50 border-primary-200' 
+                        : 'bg-gray-50 border-gray-200'
+                    } hover:shadow-lg transition-all`}>
+                      <p className="text-gray-600 leading-relaxed mb-4">{item.desc}</p>
+                      <div className={`inline-flex items-center gap-2 text-sm font-medium ${
+                        item.highlight ? 'text-primary-700' : 'text-gray-700'
+                      }`}>
+                        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                        </svg>
+                        {item.action}
+                      </div>
+                    </div>
                   </div>
                 </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center mt-12">
-            <Link href="/program" className="inline-flex items-center text-sm uppercase tracking-widest text-primary-400 hover:text-white transition-colors">
-              View Full Schedule
-              <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-              </svg>
-            </Link>
+              ))}
+            </div>
           </div>
         </div>
       </div>
 
       {/* Awards - White background with icons */}
-      <div className="bg-white py-20">
+      <div className="bg-gray-50 py-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="text-center mb-16">
             <div className="text-xs uppercase tracking-widest text-primary-600 mb-3">Recognition</div>
-            <h2 className="text-4xl sm:text-5xl font-light text-gray-900">Awards & Prizes</h2>
+            <h2 className="text-4xl sm:text-5xl font-light text-gray-900">Awards</h2>
+            <p className="text-gray-600 mt-4">Each academic track will grant two awards to outstanding participants</p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {[
-              { title: 'Best Paper Award', prize: '$1,000', icon: (
-                <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                </svg>
-              )},
-              { title: 'Best Paper by Track', prize: '$500', icon: (
-                <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                </svg>
-              )},
-              { title: 'Best Oral Presentation', prize: '$300', icon: (
-                <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
-                </svg>
-              )},
-              { title: 'Best Poster', prize: '$200', icon: (
-                <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                </svg>
-              )},
-              { title: 'Innovation Award', prize: '$500', icon: (
-                <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-                </svg>
-              )},
-              { title: 'Young Researcher', prize: '$400', icon: (
-                <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
-                </svg>
-              )}
+              { 
+                title: 'Best Oral Presentation Award', 
+                prize: '$1,000', 
+                icon: (
+                  <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                  </svg>
+                )
+              },
+              { 
+                title: 'Best Poster Presentation Award', 
+                prize: '$500', 
+                icon: (
+                  <svg className="w-12 h-12 mb-4 text-primary-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                )
+              }
             ].map((award, i) => (
-              <div key={i} className={`border border-gray-200 p-8 hover:border-primary-500 hover:shadow-xl transition-all duration-500 text-center fade-in-up delay-${(i + 1) * 100}`}>
+              <div key={i} className={`bg-white border border-gray-200 p-10 hover:border-primary-500 hover:shadow-xl transition-all duration-500 text-center fade-in-up delay-${(i + 1) * 100}`}>
                 <div className="flex justify-center">{award.icon}</div>
-                <div className="text-4xl font-light text-primary-600 mb-3">{award.prize}</div>
-                <h3 className="text-lg font-medium text-gray-900">{award.title}</h3>
+                <div className="text-5xl font-light text-primary-600 mb-3">{award.prize}</div>
+                <h3 className="text-xl font-medium text-gray-900">{award.title}</h3>
               </div>
             ))}
           </div>
 
           <div className="mt-12 text-center">
-            <p className="text-gray-600">Plus publication opportunities in partner journals</p>
+            <p className="text-gray-600">Awards will be presented for each of the three academic tracks</p>
           </div>
         </div>
       </div>
 
-      {/* Registration - Light gray */}
-      <div className="bg-gray-50 py-20">
-        <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      {/* Scientific Tracks */}
+      <div className="bg-white py-20 border-t border-gray-200">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="text-xs uppercase tracking-widest text-primary-600 mb-3">Join Us</div>
-            <h2 className="text-4xl sm:text-5xl font-light text-gray-900 mb-2">Registration</h2>
-            <p className="text-gray-600">Early bird pricing until June 30, 2026</p>
+            <div className="text-xs uppercase tracking-widest text-primary-600 mb-3">Research Areas</div>
+            <h2 className="text-4xl sm:text-5xl font-light text-gray-900">Scientific Tracks</h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { 
-                name: 'Student', 
-                price: '$75', 
-                features: ['All Sessions', 'Conference Materials', 'Refreshments', 'Networking', 'Certificate'] 
+                title: 'Medical & Health Sciences',
+                desc: 'Research in medicine, health sciences, pharmacy, and related fields',
+                icon: (
+                  <svg className="w-12 h-12 text-primary-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  </svg>
+                )
               },
               { 
-                name: 'Student+', 
-                price: '$229', 
-                features: ['Everything in Student', 'Lunch (All Days)', 'Workshop Access', 'Priority Seating', 'Gala Dinner'], 
-                featured: true 
+                title: 'Natural Sciences',
+                desc: 'Research in physics, chemistry, biology, mathematics, and related disciplines',
+                icon: (
+                  <svg className="w-12 h-12 text-primary-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+                  </svg>
+                )
               },
               { 
-                name: 'Professional', 
-                price: '$1,059', 
-                features: ['Everything in Student+', 'VIP Registration', 'VIP Lounge', 'Private Networking', 'Premium Package'] 
+                title: 'Humanities',
+                desc: 'Research in literature, history, philosophy, social sciences, and related areas',
+                icon: (
+                  <svg className="w-12 h-12 text-primary-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                  </svg>
+                )
               }
-            ].map((tier, i) => (
-              <div 
-                key={i} 
-                className={`bg-white border-2 p-8 transition-all duration-500 hover:scale-105 fade-in-up delay-${(i + 1) * 200} ${
-                  tier.featured 
-                    ? 'border-primary-500 shadow-xl relative' 
-                    : 'border-gray-200 hover:border-primary-500 hover:shadow-lg'
-                }`}
-              >
-                {tier.featured && (
-                  <div className="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-primary-500 text-white px-4 py-1 text-xs uppercase tracking-wider">
-                    Popular
-                  </div>
-                )}
-                
-                <div className="mb-8">
-                  <div className="text-sm uppercase tracking-wider text-gray-500 mb-3">{tier.name}</div>
-                  <div className="text-5xl font-light text-gray-900">{tier.price}</div>
-                </div>
-                
-                <div className="space-y-3 mb-8">
-                  {tier.features.map((feature, j) => (
-                    <div key={j} className="flex items-center gap-3">
-                      <svg className="w-5 h-5 text-primary-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-sm text-gray-600">{feature}</span>
-                    </div>
-                  ))}
-                </div>
-
-                <Link 
-                  href="/registration" 
-                  className={`block text-center py-3 text-sm uppercase tracking-wider transition-colors ${
-                    tier.featured 
-                      ? 'bg-primary-600 text-white hover:bg-primary-700' 
-                      : 'bg-gray-900 text-white hover:bg-gray-800'
-                  }`}
-                >
-                  Register
-                </Link>
+            ].map((track, i) => (
+              <div key={i} className="bg-white border-2 border-gray-200 p-8 hover:border-primary-500 hover:shadow-xl transition-all text-center">
+                <div className="flex justify-center">{track.icon}</div>
+                <h3 className="text-xl font-medium text-gray-900 mb-3">{track.title}</h3>
+                <p className="text-gray-600 text-sm">{track.desc}</p>
               </div>
             ))}
           </div>
         </div>
       </div>
 
-      {/* Contact - Dark with image grid */}
+      {/* Contact - Dark */}
       <div className="bg-gray-900 py-20 border-t border-gray-800">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -413,7 +374,7 @@ export default async function Home() {
               <div className="text-xs uppercase tracking-widest text-primary-400 mb-3">Get In Touch</div>
               <h2 className="text-4xl sm:text-5xl font-light text-white mb-6">Have Questions?</h2>
               <p className="text-lg text-gray-400 mb-8 leading-relaxed">
-                Our team is here to help with registration support, accommodation information, or any inquiries about the conference.
+                Our team at the Faculty of Graduate Studies is here to help with registration, submissions, or any inquiries about the conference.
               </p>
               
               <div className="space-y-6">
@@ -425,22 +386,21 @@ export default async function Home() {
                   </div>
                   <div>
                     <div className="text-xs uppercase tracking-wider text-gray-500 mb-1">Email</div>
-                    <a href="mailto:info@fgsconf.najah.edu" className="text-white hover:text-primary-400 transition-colors">
-                      info@fgsconf.najah.edu
+                    <a href="mailto:fgsconf@najah.edu" className="text-white hover:text-primary-400 transition-colors">
+                      fgsconf@najah.edu
                     </a>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 bg-primary-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
                     <svg className="w-6 h-6 text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
                   </div>
                   <div>
-                    <div className="text-xs uppercase tracking-wider text-gray-500 mb-1">Phone</div>
-                    <a href="tel:+970923456789" className="text-white hover:text-primary-400 transition-colors">
-                      +970-9-234-5678
-                    </a>
+                    <div className="text-xs uppercase tracking-wider text-gray-500 mb-1">Address</div>
+                    <p className="text-white">Faculty of Graduate Studies<br/>An-Najah National University, Nablus</p>
                   </div>
                 </div>
               </div>
@@ -464,7 +424,7 @@ export default async function Home() {
               <div className="relative h-48 overflow-hidden rounded-lg col-span-2">
                 <img 
                   src="https://images.unsplash.com/photo-1562774053-701939374585?w=1200&q=80" 
-                  alt="Conference venue"
+                  alt="Prince Turki Theater"
                   className="w-full h-full object-cover"
                 />
               </div>

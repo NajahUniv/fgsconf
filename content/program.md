@@ -11,67 +11,56 @@ nav_weight: 3
 
 Mark your calendars with these crucial deadlines to ensure you don't miss any important milestones.
 
-### Submission Deadlines
+### Key Deadlines
 
 | Milestone | Date |
 |-----------|------|
-| **Call for Papers Opens** | January 15, 2026 |
-| **Abstract Submission Deadline** | March 30, 2026 |
-| **Full Paper Submission Deadline** | April 15, 2026 |
-| **Notification of Acceptance** | May 30, 2026 |
-| **Camera-Ready Submission** | June 15, 2026 |
-| **Early Bird Registration Ends** | June 30, 2026 |
-| **Conference Dates** | August 15-17, 2026 |
+| **Submission Deadline** | January 1, 2026 |
+| **Acceptance Notification** | February 15, 2026 |
+| **Conference Dates** | April 12-13, 2026 |
 
 *All deadlines are 23:59 GMT*
 
 ## Conference Program
 
-### Day 1 - August 15, 2026
+**Date**: Sunday–Monday, April 12–13, 2026  
+**Venue**: Prince Turki Theater, An-Najah National University
 
-**Opening Ceremony & Keynotes**
-- 09:00 - Registration & Welcome Coffee
-- 10:00 - Opening Ceremony
-- 11:00 - Keynote Address 1: "The Future of Graduate Research"
-- 12:30 - Lunch Break
-- 14:00 - Parallel Sessions (Track A, B, C)
-- 16:00 - Coffee Break & Networking
-- 16:30 - Poster Session 1
-- 18:00 - Welcome Reception
+### Program Schedule
 
-### Day 2 - August 16, 2026
+A detailed conference schedule and session timetable will be announced later on this website after the acceptance notifications are sent out.
 
-**Research Presentations & Workshops**
-- 09:00 - Keynote Address 2: "Interdisciplinary Innovation"
-- 10:30 - Coffee Break
-- 11:00 - Parallel Sessions (Track A, B, C, D)
-- 13:00 - Lunch Break
-- 14:00 - Workshop Sessions
-  - Research Methodology
-  - Academic Writing and Publishing
-  - Grant Proposal Development
-- 16:00 - Coffee Break
-- 16:30 - Panel Discussion: "Career Paths for Graduate Researchers"
-- 18:00 - Cultural Evening
+The program will include:
+- Opening ceremony
+- Keynote presentations
+- Parallel research sessions across three tracks
+- Poster presentations
+- Networking sessions
+- Awards ceremony
 
-### Day 3 - August 17, 2026
+## Scientific Tracks
 
-**Final Sessions & Closing**
-- 09:00 - Keynote Address 3: "Research Impact and Social Change"
-- 10:30 - Coffee Break
-- 11:00 - Parallel Sessions (Track A, B, C)
-- 12:30 - Lunch Break
-- 14:00 - Best Paper Presentations
-- 15:00 - Awards Ceremony
-- 16:00 - Closing Remarks
-- 16:30 - Farewell Networking
+The conference welcomes research submissions in three main tracks:
 
-## Research Tracks
+### Track 1: Medical and Health Sciences
+Research in medicine, health sciences, pharmacy, nursing, and related medical fields.
 
-- **Track A**: Science, Technology, and Engineering
-- **Track B**: Health and Medical Sciences
-- **Track C**: Social Sciences and Humanities
-- **Track D**: Business, Economics, and Management
+### Track 2: Natural Sciences
+Research in physics, chemistry, biology, mathematics, computer science, engineering, and related disciplines.
+
+### Track 3: Humanities
+Research in literature, history, philosophy, social sciences, education, law, and related areas.
+
+## Session Formats
+
+### Oral Presentations
+- 15-minute presentations followed by 5-minute Q&A
+- Parallel sessions organized by track
+- Opportunity to compete for Best Oral Presentation Award
+
+### Poster Presentations
+- Visual presentation of research findings
+- Interactive sessions with conference attendees
+- Opportunity to compete for Best Poster Presentation Award
 
 *Detailed program schedule will be published after paper acceptance notifications*
-
