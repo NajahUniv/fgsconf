@@ -73,7 +73,9 @@ Research in literature, history, philosophy, social sciences, education, law, an
 
 ### Submission Portal
 
-The online submission form and registration portal will be made available on this website. 
+Register now using the online registration form below:
+
+<PaperformEmbed />
 
 Registered participants will receive confirmation and further instructions via email.
 

@@ -39,6 +39,20 @@
   html {
     scroll-behavior: smooth;
   }
+
+  /* RTL support */
+  [dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+  }
+
+  [dir="rtl"] body {
+    font-family: var(--font-cairo), system-ui, -apple-system, sans-serif;
+  }
+
+  [dir="ltr"] body {
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  }
 }
 
 @layer components {
@@ -70,8 +84,16 @@
     @apply list-disc pl-6 mb-4 space-y-2;
   }
 
+  [dir="rtl"] .prose ul {
+    @apply pl-0 pr-6;
+  }
+
   .prose ol {
     @apply list-decimal pl-6 mb-4 space-y-2;
+  }
+
+  [dir="rtl"] .prose ol {
+    @apply pl-0 pr-6;
   }
 
   .prose li {
@@ -94,6 +116,10 @@
     @apply bg-primary-50 border border-primary-200 px-4 py-3 text-left font-semibold text-gray-900;
   }
 
+  [dir="rtl"] .prose th {
+    @apply text-right;
+  }
+
   .prose td {
     @apply border border-gray-200 px-4 py-3 text-gray-700;
   }
@@ -104,6 +130,10 @@
 
   .prose blockquote {
     @apply border-l-4 border-primary-500 pl-4 italic text-gray-700 my-4 bg-primary-50 py-2;
+  }
+
+  [dir="rtl"] .prose blockquote {
+    @apply border-l-0 border-r-4 pl-0 pr-4;
   }
 
   .prose code {

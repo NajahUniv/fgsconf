@@ -1,6 +1,13 @@
+'use client';
+
 import Link from 'next/link';
+import { useLanguage } from '@/contexts/LanguageContext';
+import { getTranslation } from '@/lib/i18n';
 
 export default function Footer() {
+  const { locale } = useLanguage();
+  const t = (key: keyof typeof import('@/lib/i18n').translations.en) => getTranslation(locale, key);
+
   return (
     <footer className="bg-gray-900 text-white relative overflow-hidden">
       {/* Background Pattern */}
@@ -22,16 +29,16 @@ export default function Footer() {
               </div>
               <div>
                 <h3 className="text-lg font-semibold">
-                  International Conference for Graduate Students
+                  {t('conferenceName')}
                 </h3>
               </div>
             </div>
             <p className="text-gray-400 text-sm mb-4">
-              Horizons of Research and Innovation - Graduate Students' Visions for the Future
+              {t('conferenceSubtitle')} - {locale === 'ar' ? 'رؤى طلاب الدراسات العليا للمستقبل' : "Graduate Students' Visions for the Future"}
             </p>
             <p className="text-gray-400 text-sm">
-              <strong className="text-white">An-Najah National University</strong><br />
-              Nablus, Palestine
+              <strong className="text-white">{locale === 'ar' ? 'جامعة النجاح الوطنية' : 'An-Najah National University'}</strong><br />
+              {locale === 'ar' ? 'نابلس، فلسطين' : 'Nablus, Palestine'}
             </p>
             
             {/* Social Links */}
@@ -56,26 +63,26 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-primary-400">Quick Links</h3>
+            <h3 className="text-lg font-semibold mb-4 text-primary-400">{t('quickLinks')}</h3>
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/objectives" className="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
-                  <span className="text-primary-400">›</span> Objectives
+                  <span className="text-primary-400">›</span> {t('objectives')}
                 </Link>
               </li>
               <li>
                 <Link href="/registration" className="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
-                  <span className="text-primary-400">›</span> Registration
+                  <span className="text-primary-400">›</span> {t('registration')}
                 </Link>
               </li>
               <li>
                 <Link href="/program" className="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
-                  <span className="text-primary-400">›</span> Program
+                  <span className="text-primary-400">›</span> {t('program')}
                 </Link>
               </li>
               <li>
                 <Link href="/awards" className="text-gray-400 hover:text-primary-400 transition-colors flex items-center gap-2">
-                  <span className="text-primary-400">›</span> Awards
+                  <span className="text-primary-400">›</span> {t('awards')}
                 </Link>
               </li>
             </ul>
@@ -83,7 +90,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-primary-400">Contact</h3>
+            <h3 className="text-lg font-semibold mb-4 text-primary-400">{t('contactInfo')}</h3>
             <ul className="space-y-3 text-sm text-gray-400">
               <li className="flex items-start gap-2">
                 <svg className="w-5 h-5 text-primary-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -95,14 +102,14 @@ export default function Footer() {
                 <svg className="w-5 h-5 text-primary-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
                 </svg>
-                <span>Prince Turki Theater</span>
+                <span>{locale === 'ar' ? 'مسرح الأمير تركي' : 'Prince Turki Theater'}</span>
               </li>
               <li>
                 <Link href="/contact" className="text-primary-400 hover:text-primary-300 transition-colors flex items-center gap-2">
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className={`w-5 h-5 ${locale === 'ar' ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 9l3 3m0 0l-3 3m3-3H8m13 0a9 9 0 11-18 0 9 9 0 0118 0z" />
                   </svg>
-                  Contact Us
+                  {t('contact')}
                 </Link>
               </li>
             </ul>
@@ -112,10 +119,14 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-8 pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
-            <p>&copy; 2026 An-Najah National University. All rights reserved.</p>
+            <p>&copy; {t('year')} {locale === 'ar' ? 'جامعة النجاح الوطنية' : 'An-Najah National University'}. {t('allRightsReserved')}.</p>
             <div className="flex gap-6 mt-4 md:mt-0">
-              <a href="#" className="hover:text-primary-400 transition-colors">Privacy Policy</a>
-              <a href="#" className="hover:text-primary-400 transition-colors">Terms of Service</a>
+              <a href="#" className="hover:text-primary-400 transition-colors">
+                {locale === 'ar' ? 'سياسة الخصوصية' : 'Privacy Policy'}
+              </a>
+              <a href="#" className="hover:text-primary-400 transition-colors">
+                {locale === 'ar' ? 'شروط الخدمة' : 'Terms of Service'}
+              </a>
             </div>
           </div>
         </div>

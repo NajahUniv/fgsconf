@@ -1,21 +1,44 @@
 'use client';
 
 import Link from 'next/link';
-import { useState } from 'react';
-
-const navigation = [
-  { name: 'Home', href: '/' },
-  { name: 'Objectives', href: '/objectives' },
-  { name: 'Registration', href: '/registration' },
-  { name: 'Program', href: '/program' },
-  { name: 'Committees', href: '/committees' },
-  { name: 'Awards', href: '/awards' },
-  { name: 'Sponsors', href: '/sponsors' },
-  { name: 'Contact', href: '/contact' },
-];
+import { useState, useEffect } from 'react';
+import { useLanguage } from '@/contexts/LanguageContext';
+import { getTranslation } from '@/lib/i18n';
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { locale, setLocale } = useLanguage();
+
+  const navigation = [
+    { name: getTranslation(locale, 'home'), href: '/' },
+    { name: getTranslation(locale, 'objectives'), href: '/objectives' },
+    { name: getTranslation(locale, 'registration'), href: '/registration' },
+    { name: getTranslation(locale, 'program'), href: '/program' },
+    { name: getTranslation(locale, 'committees'), href: '/committees' },
+    { name: getTranslation(locale, 'awards'), href: '/awards' },
+    { name: getTranslation(locale, 'sponsors'), href: '/sponsors' },
+    { name: getTranslation(locale, 'contact'), href: '/contact' },
+  ];
+
+  const toggleLanguage = () => {
+    const newLocale = locale === 'en' ? 'ar' : 'en';
+    setLocale(newLocale);
+    window.location.reload(); // Reload to apply language changes
+  };
+
+  // Load Paperform script globally
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.src = 'https://paperform.co/__embed.min.js';
+    script.async = true;
+    document.body.appendChild(script);
+
+    return () => {
+      if (script.parentNode) {
+        script.parentNode.removeChild(script);
+      }
+    };
+  }, []);
 
   return (
     <header className="bg-white/95 backdrop-blur-md shadow-md sticky top-0 z-50 border-b border-gray-200">
@@ -26,12 +49,12 @@ export default function Header() {
               <span className="text-white font-bold text-xl">FGS</span>
             </div>
             <Link href="/" className="text-xl font-bold bg-gradient-to-r from-primary-700 to-primary-900 bg-clip-text text-transparent">
-              Conference 2026
+              {getTranslation(locale, 'conferenceName')} {getTranslation(locale, 'year')}
             </Link>
           </div>
           
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex lg:gap-x-6">
+          <div className="hidden lg:flex lg:gap-x-6 lg:items-center">
             {navigation.map((item) => (
               <Link
                 key={item.name}
@@ -42,23 +65,45 @@ export default function Header() {
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary-600 group-hover:w-full transition-all duration-300"></span>
               </Link>
             ))}
-          </div>
-
-          {/* CTA Button */}
-          <div className="hidden lg:block">
-            <Link
-              href="/registration"
-              className="rounded-lg bg-primary-600 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-700 transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30"
+            
+            {/* Language Switcher */}
+            <button
+              onClick={toggleLanguage}
+              className="flex items-center gap-2 px-3 py-2 text-sm font-medium text-gray-700 hover:text-primary-600 transition-colors border border-gray-300 rounded-lg hover:border-primary-600"
+              aria-label="Toggle language"
             >
-              Register Now
-            </Link>
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+              </svg>
+              {locale === 'en' ? 'العربية' : 'English'}
+            </button>
           </div>
 
-          {/* Mobile menu button */}
-          <div className="lg:hidden">
+          {/* CTA Button & Mobile menu button */}
+          <div className="flex items-center gap-3">
+            <button
+              data-paperform-id="gradconf" 
+              data-popup-button="1"
+              className="hidden sm:block rounded-lg bg-primary-600 px-4 py-2 text-sm font-semibold text-white hover:bg-primary-700 transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30"
+            >
+              {getTranslation(locale, 'registerNow')}
+            </button>
+
+            {/* Mobile Language Switcher */}
+            <button
+              onClick={toggleLanguage}
+              className="lg:hidden p-2 text-gray-700 hover:bg-gray-100 rounded-md transition-colors"
+              aria-label="Toggle language"
+            >
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
+              </svg>
+            </button>
+
+            {/* Mobile menu button */}
             <button
               type="button"
-              className="inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:bg-gray-100 transition-colors"
+              className="lg:hidden inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:bg-gray-100 transition-colors"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             >
               <span className="sr-only">Open main menu</span>
@@ -89,13 +134,14 @@ export default function Header() {
                   {item.name}
                 </Link>
               ))}
-              <Link
-                href="/registration"
-                className="block mt-4 text-center rounded-lg bg-primary-600 px-4 py-2 text-base font-semibold text-white hover:bg-primary-700"
+              <button
+                data-paperform-id="gradconf" 
+                data-popup-button="1"
+                className="block w-full mt-4 text-center rounded-lg bg-primary-600 px-4 py-2 text-base font-semibold text-white hover:bg-primary-700"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Register Now
-              </Link>
+                {getTranslation(locale, 'registerNow')}
+              </button>
             </div>
           </div>
         )}

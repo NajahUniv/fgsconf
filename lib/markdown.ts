@@ -14,13 +14,28 @@ export interface PageData {
   content: string;
 }
 
-export function getAllPages(): PageData[] {
-  const fileNames = fs.readdirSync(contentDirectory);
+export type Locale = 'en' | 'ar';
+
+function getContentDirectory(locale: Locale = 'en'): string {
+  if (locale === 'ar') {
+    return path.join(process.cwd(), 'content', 'ar');
+  }
+  return path.join(process.cwd(), 'content');
+}
+
+export function getAllPages(locale: Locale = 'en'): PageData[] {
+  const dir = getContentDirectory(locale);
+  
+  if (!fs.existsSync(dir)) {
+    return [];
+  }
+  
+  const fileNames = fs.readdirSync(dir);
   const allPagesData = fileNames
     .filter((fileName) => fileName.endsWith('.md'))
     .map((fileName) => {
       const slug = fileName.replace(/\.md$/, '');
-      const fullPath = path.join(contentDirectory, fileName);
+      const fullPath = path.join(dir, fileName);
       const fileContents = fs.readFileSync(fullPath, 'utf8');
       const { data, content } = matter(fileContents);
 
@@ -38,13 +53,14 @@ export function getAllPages(): PageData[] {
   return allPagesData.sort((a, b) => a.nav_weight - b.nav_weight);
 }
 
-export function getPageBySlug(slug: string): PageData | null {
-  const pages = getAllPages();
+export function getPageBySlug(slug: string, locale: Locale = 'en'): PageData | null {
+  const pages = getAllPages(locale);
   return pages.find((page) => page.slug === slug || page.slug === `/${slug}`) || null;
 }
 
-export function getPageContent(fileName: string): PageData | null {
-  const fullPath = path.join(contentDirectory, `${fileName}.md`);
+export function getPageContent(fileName: string, locale: Locale = 'en'): PageData | null {
+  const dir = getContentDirectory(locale);
+  const fullPath = path.join(dir, `${fileName}.md`);
   
   if (!fs.existsSync(fullPath)) {
     return null;
